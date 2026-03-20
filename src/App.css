@@ -1,0 +1,206 @@
+/* =================================
+   GLOBAL STYLES
+================================= */
+
+:root {
+  --primary: #0b3d91;
+  --primary-dark: #072c6c;
+  --accent: #1e6bd6;
+  --background: #f4f6f9;
+  --card-bg: #ffffff;
+  --text-main: #1f2937;
+  --text-muted: #6b7280;
+  --border: #e5e7eb;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+
+/* =================================
+   HERO SECTION (Landing Page)
+================================= */
+
+.hero-section {
+  text-align: center;
+  padding: 90px 20px;
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: white;
+}
+
+.hero-section h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.hero-section p {
+  font-size: 1.2rem;
+  max-width: 650px;
+  margin: auto;
+  opacity: 0.9;
+}
+
+
+/* =================================
+   BUTTON STYLE
+================================= */
+
+.hero-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  color: white;
+  background: var(--accent);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero-button:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+
+/* =================================
+   DASHBOARD SECTIONS
+================================= */
+
+.dashboard-sections {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 60px 20px;
+  flex-wrap: wrap;
+}
+
+.dashboard-card {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: 30px;
+  width: 320px;
+  border: 1px solid var(--border);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.dashboard-card h2 {
+  font-size: 1.5rem;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.dashboard-card p {
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+
+/* =================================
+   INFORMATION SECTION
+================================= */
+
+.info-section {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  padding: 60px 20px;
+  flex-wrap: wrap;
+  background: #eef2f7;
+}
+
+.info-card {
+  background: white;
+  padding: 28px;
+  border-radius: 10px;
+  width: 320px;
+  border: 1px solid var(--border);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.info-card h2 {
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.info-card p {
+  color: var(--text-muted);
+}
+
+.info-card ul {
+  list-style: none;
+  margin-top: 15px;
+}
+
+.info-card li {
+  margin-bottom: 8px;
+}
+
+.info-card a {
+  text-decoration: none;
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.info-card a:hover {
+  text-decoration: underline;
+}
+
+
+/* =================================
+   DIVIDER
+================================= */
+
+hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 0;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 1024px) {
+
+  .dashboard-sections {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .info-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .dashboard-card,
+  .info-card {
+    width: 90%;
+  }
+
+  .hero-section h1 {
+    font-size: 2.2rem;
+  }
+}
